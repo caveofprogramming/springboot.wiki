@@ -6,7 +6,7 @@ For other tutorials and information, [Spring.io](https://spring.io/) is absolute
 
 This course is still under construction, but as of 18th February 2018, I've written enough source code to begin to add the final videos to the course. You can find a site I've created using the code from the course here: [OtherFreaks.com](https://otherfreaks.com/)
 
-
+![Otherfreaks.com](https://www.caveofprogramming.com/images/otherfreaks.jpg)
 
  **_Here's the source code; each section of the course has at least the source code as it was by the time I finished working on the section, so when you look at source code for earlier videos in a particular section you're liable to find code in there that you don't actually see in the video course until the end of the section._**
 
