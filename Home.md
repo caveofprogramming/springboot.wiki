@@ -27,8 +27,7 @@ This course is still under construction, but as of 18th February 2018, I've writ
 
 ### Composing Pages with Apache Tiles                                                           
 * [Setting up Apache Tiles](https://github.com/caveofprogramming/springboot/tree/master/spring-boot-tutorial-tiles)
-* [Creating Tiles Definitions]
- (https://github.com/caveofprogramming/springboot/tree/master/spring-boot-tutorial-tiles)                                                               
+* [Creating Tiles Definitions](https://github.com/caveofprogramming/springboot/tree/master/spring-boot-tutorial-tiles)                                                               
 * [Adding and Extending Tiles Definition ](https://github.com/caveofprogramming/springboot/tree/master/spring-boot-tutorial-tiles)
 
 ### Bootstrap and Static Resources                                                   
