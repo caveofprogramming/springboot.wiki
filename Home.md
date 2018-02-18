@@ -31,13 +31,13 @@ This course is still under construction, but as of 18th February 2018, I've writ
 * [Adding and Extending Tiles Definition ](https://github.com/caveofprogramming/springboot/tree/master/spring-boot-tutorial-tiles)
 
 ### Bootstrap and Static Resources                                                   
- Static Resources - Bootstrap                                                             
- Adding a Bootstrap Navbar                                                                
- Styling the Navbar                                                                       
- Setting the Context Root                                                                 
- The Bootstrap Grid                                                                       
- Bootstrap Panels                                                                         
- Adding a HTML Form  
+* [Static Resources - Bootstrap](https://github.com/caveofprogramming/springboot/tree/master/spring-boot-tutorial-static-resources)                                                             
+* [Adding a Bootstrap Navbar](https://github.com/caveofprogramming/springboot/tree/master/spring-boot-tutorial-navbar)                                                               
+* [Styling the Navbar](https://github.com/caveofprogramming/springboot/tree/master/spring-boot-tutorial-styling-navbar)                                                                       
+* [Setting the Context Root](https://github.com/caveofprogramming/springboot/tree/master/spring-boot-tutorial-context-root)                                                                 
+* [The Bootstrap Grid](https://github.com/caveofprogramming/springboot/tree/master/spring-boot-tutorial-bootstrap-panels)                                                                                     
+* [Bootstrap Panels](https://github.com/caveofprogramming/springboot/tree/master/spring-boot-tutorial-bootstrap-panels)                                                                         
+* [Adding a HTML Form](https://github.com/caveofprogramming/springboot/tree/master/spring-boot-tutorial-bootstrap-panels)                
 ### Using Data: Hibernate and JPA                                                                     
  JUnit                                                                                    
  MySQL Databases                                                                          
