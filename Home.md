@@ -2,6 +2,8 @@
 
 Welcome to the [Cave of Programming](https://www.caveofprogramming.com) resources page. Here you can find source code for the projects in the course -- just scroll down a bit. 
 
+The source code linked to on this page accompanies the video course [Learn Spring Boot: Create a Social Network](https://courses.caveofprogramming.com/courses/spring-boot-tutorial), but if you've just stumbled on this page by mistake, feel free to browse and use the code in whatever way you like.
+
 For other tutorials and information, [Spring.io](https://spring.io/) is absolutely fantastic -- I referred to it constantly while creating this course.
 
 This course is still under construction, but as of 18th February 2018, I've written enough source code to begin to add the final videos to the course. You can find a site I've created using the code from the course here: [OtherFreaks.com](https://otherfreaks.com/)
