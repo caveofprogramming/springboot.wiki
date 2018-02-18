@@ -2,16 +2,17 @@
 * Prerequisites                                                                            
 * Installing Software                                                                      
 * Creating a Maven Spring Boot Project
-* [A Basic Web App](https://github.com/caveofprogramming/springboot/tree/master/spring-boot-tutorial)  
-                                                                                                                          
-Template Engines                                                                         
- Adding a JSP                                                                             
+* [A Basic Web App](https://github.com/caveofprogramming/springboot/tree/master/spring-boot-tutorial)                                                                                                                          
+* Template Engines                                                                         
+* [Adding a JSP](https://github.com/caveofprogramming/springboot/tree/master/spring-boot-tutorial-jsps)                                                                             
  Generating a Project Without Eclipse                                                     
- Packaging with Maven                                                                     
- Building with Eclipse                                                                    
- Executable Wars                                                                          
- Deploying to Existing Tomcat                                                             
- Multiple Pages and Controllers
+* [Packaging with Maven](https://github.com/caveofprogramming/springboot/tree/master/spring-boot-tutorial-war)                                                                     
+* [Building with Eclipse](https://github.com/caveofprogramming/springboot/tree/master/spring-boot-tutorial-war)                                                                     
+* [Executable Wars](https://github.com/caveofprogramming/springboot/tree/master/spring-boot-tutorial-war)                                                                           
+* [Deploying to Existing Tomcat](https://github.com/caveofprogramming/springboot/tree/master/spring-boot-tutorial-war)       
+                                                                         
+* [Multiple Pages and Controllers](https://github.com/caveofprogramming/springboot/tree/master/spring-boot-tutorial-multiple-controllers)
+
 ### Composing Pages with Apache Tiles                                                           
  Setting up Apache Tiles                                                                  
  Creating Tiles Definitions                                                               
