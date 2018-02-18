@@ -8,12 +8,16 @@ This course is still under construction, but as of 18th February 2018, I've writ
 
 ![OtherFreaks.com](https://www.caveofprogramming.com/images/otherfreaks.jpg?3345)
 
- **_Here's the source code; each section of the course has at least the source code as it was by the time I finished working on the section, so when you look at source code for earlier videos in a particular section you're liable to find code in there that you don't actually see in the video course until the end of the section._**
+ **_Following is the source code for the course; each section of the course has at least the source code as it was by the time I finished working on the section, so when you look at source code for earlier videos in a particular section you're liable to find code in there that you don't actually see in the video course until the end of the section._**
 
 
 ***
 
-If you're handy with the command line and you've installed _git_, you can clone the entire code repository to your computer by typing `git clone https://github.com/caveofprogramming/springboot`
+If you're handy with the command line and you've installed _git_, you can clone the entire code repository to your computer by typing 
+
+* `git clone https://github.com/caveofprogramming/springboot`
+
+***
 
 ### Creating a Basic Web App
 * Prerequisites                                                                            
