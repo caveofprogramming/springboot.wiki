@@ -1,4 +1,14 @@
-# Cave of Programming Spring Boot Tutorial Information and Source Code
+# Cave of Programming Spring Boot Tutorial Resources and Source Code
+
+Welcome to the [Cave of Programming](https://www.caveofprogramming.com) resources page. Here you can find source code for the projects in the course -- just scroll down a bit. 
+
+For other tutorials and information, [Spring.io](https://spring.io/) is absolutely fantastic -- I referred to it constantly while creating this course.
+
+This course is still under construction, but as of 18th February 2018, I've written enough source code to begin to add the final videos to the course. You can find a site I've created using the source code from the course here: [OtherFreaks.com](https://otherfreaks.com/)
+
+![Other Freaks dot com](https://www.caveofprogramming.com/images/otherfreaks.jpg)
+
+## Here's the source code; each section of the course has at least the source code as it was by the time I finished working on the section, so when you look at earlier videos in a particular section you're liable to find code in there that you don't actually see in the video course until the end of the section.
 
 ### Creating a Basic Web App
 * Prerequisites                                                                            
