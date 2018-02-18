@@ -8,7 +8,7 @@ This course is still under construction, but as of 18th February 2018, I've writ
 
 ![Other Freaks dot com](https://www.caveofprogramming.com/images/otherfreaks.jpg)
 
- **_Here's the source code; each section of the course has at least the source code as it was by the time I finished working on the section, so when you look at earlier videos in a particular section you're liable to find code in there that you don't actually see in the video course until the end of the section._**
+ **_Here's the source code; each section of the course has at least the source code as it was by the time I finished working on the section, so when you look at source code for earlier videos in a particular section you're liable to find code in there that you don't actually see in the video course until the end of the section._**
 
 ### Creating a Basic Web App
 * Prerequisites                                                                            
