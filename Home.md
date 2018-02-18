@@ -5,7 +5,7 @@
 * [A Basic Web App](https://github.com/caveofprogramming/springboot/tree/master/spring-boot-tutorial)                                                                                                                          
 * Template Engines                                                                         
 * [Adding a JSP](https://github.com/caveofprogramming/springboot/tree/master/spring-boot-tutorial-jsps)                                                                             
- Generating a Project Without Eclipse                                                     
+* Generating a Project Without Eclipse                                                     
 * [Packaging with Maven](https://github.com/caveofprogramming/springboot/tree/master/spring-boot-tutorial-war)                                                                     
 * [Building with Eclipse](https://github.com/caveofprogramming/springboot/tree/master/spring-boot-tutorial-war)                                                                     
 * [Executable Wars](https://github.com/caveofprogramming/springboot/tree/master/spring-boot-tutorial-war)                                                                           
