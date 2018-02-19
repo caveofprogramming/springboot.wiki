@@ -50,14 +50,15 @@ If you're handy with the command line and you've installed _git_, you can clone 
 * [Bootstrap Panels](https://github.com/caveofprogramming/springboot/tree/master/spring-boot-tutorial-bootstrap-panels)                                                                         
 * [Adding a HTML Form](https://github.com/caveofprogramming/springboot/tree/master/spring-boot-tutorial-bootstrap-panels)                
 ### Using Data: Hibernate and JPA                                                                     
- JUnit                                                                                    
+* [JUnit](https://github.com/caveofprogramming/springboot/tree/master/spring-boot-tutorial-junit)                                                                                    
  MySQL Databases                                                                          
  Creating a MySQL User                                                                    
- Connecting to MySQL                                                                      
- Creating a Domain Object                                                                 
- Using JPA                                                                                
- Using CrudRepository                                                                     
- Retrieving the Most Recent Status Object 
+* [Connecting to MySQL](https://github.com/caveofprogramming/springboot/tree/master/spring-boot-tutorial-connecting)                                                                      
+* [Creating a Domain Object](https://github.com/caveofprogramming/springboot/tree/master/spring-boot-tutorial-domain-objects)                                                                 
+* [Using JPA](https://github.com/caveofprogramming/springboot/tree/master/spring-boot-tutorial-domain-objects)                                                                                
+* [Using CrudRepository](https://github.com/caveofprogramming/springboot/tree/master/spring-boot-tutorial-crud-repository)                                                                     
+* [Retrieving the Most Recent Status Object](https://github.com/caveofprogramming/springboot/tree/master/spring-boot-tutorial-finding-by-order)
+
 ### Spring Forms and Displaying Data                                                
  Adding a Service Layer                                                                   
  Model and View                                                                           
