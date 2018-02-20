@@ -4,7 +4,9 @@
 
 Welcome to the [Cave of Programming](https://www.caveofprogramming.com) resources page. Here you can find source code for the projects in the course -- just scroll down a bit. 
 
-The source code linked to on this page accompanies the video course [Learn Spring Boot: Create a Social Network](https://courses.caveofprogramming.com/courses/spring-boot-tutorial), but if you've just stumbled on this page by mistake, feel free to browse and use the code in whatever way you like.
+The source code linked to on this page accompanies the video course **[Learn Spring Boot: Create a Social Network](https://courses.caveofprogramming.com/courses/spring-boot-tutorial)**, but if you've just stumbled on this page by mistake, feel free to browse and use the code in whatever way you like.
+
+This course is so long and I've taken so long to finish it, that a few annotations have got deprecated while I've still been creating it. I plan to fix that, but meanwhile, [here's my very latest, up-to-date code](https://github.com/caveofprogramming/springboot/tree/master/messagingtest).
 
 For other tutorials and information, [Spring.io](https://spring.io/) is absolutely fantastic -- I referred to it constantly while creating this course.
 
