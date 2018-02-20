@@ -23,6 +23,8 @@ If you're handy with the command line and you've installed _git_, you can clone 
 
 * `git clone https://github.com/caveofprogramming/springboot`
 
+[The complete repository can be browsed online here](https://github.com/caveofprogramming/springboot).
+
 ***
 
 ### Creating a Basic Web App
